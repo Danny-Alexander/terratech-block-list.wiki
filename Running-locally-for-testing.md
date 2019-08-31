@@ -1,5 +1,3 @@
-# Running locally for testing etc
-
 There's a script in `test` folder to host the repo folder using a basic python web server for windows. It should be trivial to execute the same python command on other OS's, though I don't know how exactly.
 
 ## Windows
