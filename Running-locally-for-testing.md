@@ -3,7 +3,7 @@ There's a script in `test` folder to host the repo folder using a basic python w
 ## Windows
 
 1. [Install Python 3](https://www.python.org/downloads/) if it's not already installed
-1. Run `start-web-server.cmd` script in the `test` folder
+1. Run `start-web-server.cmd` script in the `test` folder <details><summary>Expected result</summary>A console window opens with ``` Serving HTTP on 0.0.0.0 port 8000 (http://0.0.0.0:8000/) ... ``` or similar.</details>
 1. Open http://localhost:8000 in your browser
 
 ### Trouble shooting
